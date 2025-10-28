@@ -56,13 +56,13 @@ const Contact = () => {
   const socialLinks = [
     { 
       icon: <Github className="w-6 h-6" />, 
-      link: "https://github.com/KubraNoor01",
+      link: "https://github.com/fakhar784565",
       label: "GitHub",
       color: "hover:bg-gray-700"
     },
     { 
       icon: <Linkedin className="w-6 h-6" />, 
-      link: "https://www.linkedin.com/in/kubra-noor-45a495325?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+      link: "https://www.linkedin.com/in/fakhar33/",
       label: "LinkedIn",
       color: "hover:bg-blue-600"
     },
@@ -71,12 +71,6 @@ const Contact = () => {
       link: "#",
       label: "Twitter",
       color: "hover:bg-blue-400"
-    },
-    { 
-      icon: <Mail className="w-6 h-6" />, 
-      link: "mailto:cae707988",
-      label: "Email",
-      color: "hover:bg-red-500"
     }
   ];
 
@@ -227,10 +221,10 @@ const Contact = () => {
           {/* Footer */}
           <div className="text-center mt-16 pt-8 border-t border-gray-700/50">
             <p className="text-gray-400 text-sm">
-              © 2024 Kubra Noor. All rights reserved.
+              © 2025 Fakhar Hayyat. All rights reserved.
             </p>
             <p className="text-gray-500 text-xs mt-2">
-              Built with ❤️ using React & TypeScript
+              Built using React & TypeScript
             </p>
           </div>
         </div>

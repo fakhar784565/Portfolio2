@@ -50,8 +50,8 @@ const Navbar = () => {
             className="flex items-center space-x-2 group hover-lift"
           >
             <Code2 className="w-8 h-8 text-purple-500 group-hover:text-purple-400 transition-colors duration-300" />
-            <span className="text-xl font-bold text-white group-hover:text-purple-400 transition-colors duration-300">
-              Kubra Noor
+            <span className="text-xl font-extrabold bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 text-transparent bg-clip-text tracking-wide group-hover:opacity-90 transition-all duration-300">
+              Fakhar&nbsp;Hayat
             </span>
           </a>
 

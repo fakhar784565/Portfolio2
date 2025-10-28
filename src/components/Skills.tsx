@@ -151,8 +151,8 @@ const Skills = () => {
             <div className="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
               {[
                 'Agile (Scrum)', 'UML Diagrams', 'Software Testing', 'Test Case Design', 'Performance Testing',
-                'API Testing', 'Mobile App Development', 'Responsive Design', 'UI/UX Design', 'Version Control',
-                'CI/CD Pipelines', 'Cloud Deployment', 'Database Design', 'System Architecture', 'Documentation'
+                'API Testing', 'Responsive Design', 'Version Control',
+                'CI/CD Pipelines', 'Cloud Deployment','Documentation'
               ].map((skill, index) => (
                 <span
                   key={skill}
