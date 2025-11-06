@@ -56,7 +56,7 @@ const Contact = () => {
   const socialLinks = [
     { 
       icon: <Github className="w-6 h-6" />, 
-      link: "https://github.com/fakhar784565",
+      link: "https://github.com/fakhar35",
       label: "GitHub",
       color: "hover:bg-gray-700"
     },
@@ -67,10 +67,10 @@ const Contact = () => {
       color: "hover:bg-blue-600"
     },
     { 
-      icon: <Twitter className="w-6 h-6" />, 
-      link: "#",
-      label: "Twitter",
-      color: "hover:bg-blue-400"
+      icon: <Mail className="w-6 h-6" />, 
+      link: "mailto:fh376@drexel.edu",
+      label: "Email",
+      color: "hover:bg-emerald-600"
     }
   ];
 
@@ -78,13 +78,13 @@ const Contact = () => {
     <section className="py-12 sm:py-16 md:py-20 px-4 sm:px-6 lg:px-8 relative" id="contact">
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-20 left-10 w-32 h-32 bg-purple-500/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 right-10 w-40 h-40 bg-blue-500/10 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 left-10 w-32 h-32 bg-emerald-500/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 right-10 w-40 h-40 bg-teal-500/10 rounded-full blur-3xl"></div>
       </div>
 
       <div className="max-w-7xl mx-auto relative z-10">
         <div className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-12 md:mb-16 bg-gradient-to-r from-purple-500 to-blue-500 text-transparent bg-clip-text">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-12 md:mb-16 bg-gradient-to-r from-emerald-500 to-teal-500 text-transparent bg-clip-text">
             Get in Touch
           </h2>
 
@@ -93,20 +93,34 @@ const Contact = () => {
             <div className="space-y-8 animate-slide-in-left">
               <div>
                 <h3 className="text-xl sm:text-2xl font-semibold text-white mb-4">Let's Connect</h3>
-                <p className="text-gray-300 text-base sm:text-lg leading-relaxed">
+                <p className="text-gray-300 text-base sm:text-lg leading-relaxed mb-4">
                   I'm always open to new opportunities and collaborations. Whether you have a project in mind, 
                   want to discuss potential opportunities, or just want to say hello, I'd love to hear from you!
                 </p>
+                <div className="space-y-2 text-gray-300">
+                  <p className="flex items-center space-x-2">
+                    <Mail className="w-4 h-4 text-emerald-400" />
+                    <a href="mailto:fh376@drexel.edu" className="hover:text-emerald-400 transition-colors">fh376@drexel.edu</a>
+                  </p>
+                  <p className="flex items-center space-x-2">
+                    <span className="text-emerald-400">📞</span>
+                    <a href="tel:+12156692314" className="hover:text-emerald-400 transition-colors">+1 (215) 669-2314</a>
+                  </p>
+                  <p className="flex items-center space-x-2">
+                    <span className="text-emerald-400">🌐</span>
+                    <a href="https://fakharhayat.com" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-400 transition-colors">fakharhayat.com</a>
+                  </p>
+                </div>
               </div>
 
               {/* Contact Stats */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="glass-effect p-4 rounded-lg text-center">
-                  <div className="text-2xl font-bold text-purple-400">24/7</div>
+                  <div className="text-2xl font-bold text-emerald-400">24/7</div>
                   <div className="text-sm text-gray-400">Response Time</div>
                 </div>
                 <div className="glass-effect p-4 rounded-lg text-center">
-                  <div className="text-2xl font-bold text-blue-400">100%</div>
+                  <div className="text-2xl font-bold text-teal-400">100%</div>
                   <div className="text-sm text-gray-400">Client Satisfaction</div>
                 </div>
               </div>
@@ -121,7 +135,7 @@ const Contact = () => {
                       href={social.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className={`group p-3 rounded-full bg-gray-800 text-purple-400 hover:text-white transition-all transform hover:scale-110 ${social.color} focus-ring`}
+                      className={`group p-3 rounded-full bg-gray-800 text-emerald-400 hover:text-white transition-all transform hover:scale-110 ${social.color} focus-ring`}
                       aria-label={social.label}
                     >
                       {social.icon}
@@ -145,7 +159,7 @@ const Contact = () => {
                     placeholder="John Doe"
                     value={formData.name}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:outline-none focus:border-purple-500 text-white placeholder-gray-400 transition-all text-base sm:text-lg focus-ring"
+                    className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:outline-none focus:border-emerald-500 text-white placeholder-gray-400 transition-all text-base sm:text-lg focus-ring"
                     required
                   />
                 </div>
@@ -161,7 +175,7 @@ const Contact = () => {
                     placeholder="john@example.com"
                     value={formData.email}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:outline-none focus:border-purple-500 text-white placeholder-gray-400 transition-all text-base sm:text-lg focus-ring"
+                    className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:outline-none focus:border-emerald-500 text-white placeholder-gray-400 transition-all text-base sm:text-lg focus-ring"
                     required
                   />
                 </div>
@@ -177,14 +191,14 @@ const Contact = () => {
                     value={formData.message}
                     onChange={handleChange}
                     rows={4}
-                    className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:outline-none focus:border-purple-500 text-white placeholder-gray-400 transition-all resize-none text-base sm:text-lg focus-ring"
+                    className="w-full px-4 py-3 bg-gray-800/50 border border-gray-700 rounded-lg focus:outline-none focus:border-emerald-500 text-white placeholder-gray-400 transition-all resize-none text-base sm:text-lg focus-ring"
                     required
                   ></textarea>
                 </div>
 
                 {/* Submit Status */}
                 {submitStatus === 'success' && (
-                  <div className="flex items-center space-x-2 text-green-400 bg-green-400/10 p-3 rounded-lg">
+                  <div className="flex items-center space-x-2 text-emerald-400 bg-emerald-400/10 p-3 rounded-lg border border-emerald-500/20">
                     <CheckCircle className="w-5 h-5" />
                     <span>Message sent successfully!</span>
                   </div>
@@ -200,7 +214,7 @@ const Contact = () => {
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="w-full px-6 py-3 bg-gradient-to-r from-purple-500 to-blue-500 text-white rounded-lg hover:opacity-90 transition-all text-base sm:text-lg font-semibold flex items-center justify-center space-x-2 disabled:opacity-50 disabled:cursor-not-allowed focus-ring"
+                  className="w-full px-6 py-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-lg hover:opacity-90 transition-all text-base sm:text-lg font-semibold flex items-center justify-center space-x-2 disabled:opacity-50 disabled:cursor-not-allowed focus-ring"
                 >
                   {isSubmitting ? (
                     <>

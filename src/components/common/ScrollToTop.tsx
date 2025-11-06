@@ -29,7 +29,7 @@ const ScrollToTop: React.FC = () => {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 z-40 p-3 bg-gradient-to-r from-purple-500 to-blue-500 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 focus-ring animate-fade-in"
+          className="fixed bottom-8 right-8 z-40 p-3 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110 focus-ring animate-fade-in hover:from-emerald-600 hover:to-teal-600"
           aria-label="Scroll to top"
         >
           <ArrowUp className="w-5 h-5" />

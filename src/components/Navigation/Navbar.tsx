@@ -49,8 +49,8 @@ const Navbar = () => {
             href="#home" 
             className="flex items-center space-x-2 group hover-lift"
           >
-            <Code2 className="w-8 h-8 text-purple-500 group-hover:text-purple-400 transition-colors duration-300" />
-            <span className="text-xl font-extrabold bg-gradient-to-r from-blue-400 via-purple-500 to-pink-500 text-transparent bg-clip-text tracking-wide group-hover:opacity-90 transition-all duration-300">
+            <Code2 className="w-8 h-8 text-emerald-500 group-hover:text-emerald-400 transition-colors duration-300" />
+            <span className="text-xl font-extrabold bg-gradient-to-r from-emerald-400 via-teal-500 to-cyan-500 text-transparent bg-clip-text tracking-wide group-hover:opacity-90 transition-all duration-300">
               Fakhar&nbsp;Hayat
             </span>
           </a>
@@ -61,17 +61,17 @@ const Navbar = () => {
               <a
                 key={item.id}
                 href={`#${item.id}`}
-                className={`relative px-3 py-2 text-sm font-medium transition-all duration-300 hover:text-purple-400 focus-ring ${
+                className={`relative px-3 py-2 text-sm font-medium transition-all duration-300 hover:text-emerald-400 focus-ring ${
                   activeSection === item.id 
-                    ? 'text-purple-400' 
+                    ? 'text-emerald-400' 
                     : 'text-gray-300 hover:text-white'
                 }`}
               >
                 {item.label}
                 {activeSection === item.id && (
-                  <div className="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-purple-500 to-blue-500 animate-fade-in"></div>
+                  <div className="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-emerald-500 to-teal-500 animate-fade-in"></div>
                 )}
-                <div className="absolute inset-0 bg-purple-500/10 rounded-lg opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
+                <div className="absolute inset-0 bg-emerald-500/10 rounded-lg opacity-0 hover:opacity-100 transition-opacity duration-300"></div>
               </a>
             ))}
           </nav>

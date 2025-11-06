@@ -67,7 +67,7 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onToggle, activeSection
                   onClick={() => handleNavClick(`#${item.id}`)}
                   className={`w-full text-left px-4 py-3 rounded-lg transition-all duration-300 group focus-ring ${
                     activeSection === item.id
-                      ? 'bg-purple-500/20 text-purple-400 border border-purple-500/30'
+                      ? 'bg-emerald-500/20 text-emerald-400 border border-emerald-500/30'
                       : 'text-gray-300 hover:text-white hover:bg-gray-800/50'
                   }`}
                   style={{ animationDelay: `${index * 100}ms` }}
@@ -75,10 +75,10 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onToggle, activeSection
                   <div className="flex items-center justify-between">
                     <span className="font-medium">{item.label}</span>
                     {activeSection === item.id && (
-                      <div className="w-2 h-2 bg-purple-400 rounded-full animate-pulse"></div>
+                      <div className="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
                     )}
                   </div>
-                  <div className="absolute inset-0 bg-gradient-to-r from-purple-500/10 to-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-lg"></div>
+                  <div className="absolute inset-0 bg-gradient-to-r from-emerald-500/10 to-teal-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-300 rounded-lg"></div>
                 </button>
               </li>
             ))}
@@ -87,8 +87,8 @@ const MobileMenu: React.FC<MobileMenuProps> = ({ isOpen, onToggle, activeSection
           {/* Footer */}
           <div className="p-6 border-t border-gray-700/50">
             <div className="text-center">
-              <p className="text-xs text-gray-500">© 2024 Kubra Noor</p>
-              <p className="text-xs text-gray-500 mt-1">Frontend Developer</p>
+              <p className="text-xs text-gray-500">© 2025 Fakhar Hayat</p>
+              <p className="text-xs text-gray-500 mt-1">Software Engineer</p>
             </div>
           </div>
         </div>

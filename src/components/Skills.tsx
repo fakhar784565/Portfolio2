@@ -1,5 +1,5 @@
-import React, { useState, useEffect } from 'react';
-import { Code, Database, Palette, Smartphone, Globe, Zap } from 'lucide-react';
+import { useState, useEffect } from 'react';
+import { Database, Palette, Zap } from 'lucide-react';
 
 const Skills = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -43,12 +43,16 @@ const Skills = () => {
       name: 'Backend & Languages',
       icon: <Database className="w-6 h-6" />,
       skills: [
-        { name: 'Java', level: 85, color: '#ED8B00' },
-        { name: 'C++', level: 80, color: '#00599C' },
-        { name: 'RESTful APIs', level: 88, color: '#FF6B6B' },
-        { name: 'MongoDB', level: 82, color: '#47A248' },
-        { name: 'PostgreSQL', level: 75, color: '#336791' },
-        { name: 'MySQL', level: 78, color: '#4479A1' }
+        { name: 'Python', level: 90, color: '#3776AB' },
+        { name: 'Java', level: 88, color: '#ED8B00' },
+        { name: 'JavaScript (ES6+)', level: 88, color: '#F7DF1E' },
+        { name: 'C', level: 80, color: '#A8B9CC' },
+        { name: 'C++', level: 82, color: '#00599C' },
+        { name: 'Node.js', level: 85, color: '#339933' },
+        { name: 'Express.js', level: 85, color: '#000000' },
+        { name: 'RESTful APIs', level: 92, color: '#FF6B6B' },
+        { name: 'PostgreSQL', level: 85, color: '#336791' },
+        { name: 'DynamoDB', level: 80, color: '#4053D6' }
       ]
     },
     {
@@ -56,18 +60,22 @@ const Skills = () => {
       name: 'DevOps & Tools',
       icon: <Zap className="w-6 h-6" />,
       skills: [
+        { name: 'AWS', level: 88, color: '#FF9900' },
+        { name: 'Azure', level: 75, color: '#0078D4' },
         { name: 'Git/GitHub', level: 90, color: '#F05032' },
-        { name: 'GitHub Actions (CI/CD)', level: 80, color: '#2088FF' },
-        { name: 'AWS', level: 75, color: '#FF9900' },
+        { name: 'GitHub Actions (CI/CD)', level: 88, color: '#2088FF' },
+        { name: 'Docker', level: 85, color: '#2496ED' },
+        { name: 'Kubernetes', level: 78, color: '#326CE5' },
+        { name: 'Databricks', level: 82, color: '#FF3621' },
+        { name: 'Postman', level: 90, color: '#FF6C37' },
+        { name: 'Swagger/OpenAPI', level: 85, color: '#85EA2D' },
+        { name: 'Selenium WebDriver', level: 88, color: '#43B02A' },
+        { name: 'JIRA', level: 85, color: '#0052CC' },
         { name: 'VS Code', level: 92, color: '#007ACC' },
-        { name: 'IntelliJ IDEA', level: 85, color: '#000000' },
-        { name: 'Postman', level: 88, color: '#FF6C37' },
-        { name: 'Swagger/OpenAPI', level: 80, color: '#85EA2D' },
-        { name: 'Selenium', level: 85, color: '#43B02A' },
-        { name: 'Katalon Studio', level: 80, color: '#FF6B35' },
-        { name: 'Jupyter Notebook', level: 75, color: '#F37626' },
-        { name: 'Excel', level: 85, color: '#217346' },
-        { name: 'Jira', level: 80, color: '#0052CC' }
+        { name: 'IntelliJ IDEA', level: 88, color: '#000000' },
+        { name: 'Jupyter Notebook', level: 80, color: '#F37626' },
+        { name: 'Katalon Studio', level: 75, color: '#FF6B35' },
+        { name: 'TestNG/JUnit', level: 85, color: '#25A162' }
       ]
     }
   ];
@@ -78,13 +86,13 @@ const Skills = () => {
     <section className="py-12 sm:py-16 md:py-20 relative" id="skills">
       {/* Background Elements */}
       <div className="absolute inset-0 overflow-hidden">
-        <div className="absolute top-20 right-10 w-32 h-32 bg-purple-500/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-20 left-10 w-40 h-40 bg-blue-500/10 rounded-full blur-3xl"></div>
+        <div className="absolute top-20 right-10 w-32 h-32 bg-emerald-500/10 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 left-10 w-40 h-40 bg-teal-500/10 rounded-full blur-3xl"></div>
       </div>
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-12 md:mb-16 bg-gradient-to-r from-purple-500 to-blue-500 text-transparent bg-clip-text">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-center mb-8 sm:mb-12 md:mb-16 bg-gradient-to-r from-emerald-500 to-teal-500 text-transparent bg-clip-text">
             Skills & Expertise
           </h2>
 
@@ -96,7 +104,7 @@ const Skills = () => {
                 onClick={() => setActiveCategory(category.id)}
                 className={`flex items-center space-x-2 px-6 py-3 rounded-full transition-all duration-300 focus-ring ${
                   activeCategory === category.id
-                    ? 'bg-gradient-to-r from-purple-500 to-blue-500 text-white shadow-lg'
+                    ? 'bg-gradient-to-r from-emerald-500 to-teal-500 text-white shadow-lg'
                     : 'bg-gray-800/50 text-gray-300 hover:text-white hover:bg-gray-800'
                 }`}
               >
@@ -145,18 +153,41 @@ const Skills = () => {
             ))}
           </div>
 
+          {/* Certifications */}
+          <div className="mt-16 text-center">
+            <h3 className="text-xl font-semibold text-white mb-8">Certifications</h3>
+            <div className="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
+              {[
+                'AWS Certified Cloud Practitioner',
+                'AWS Solutions Architect Associate',
+                'Certified Python Developer',
+                'Python Silver Badge (HackerRank)',
+                'Databricks Professional'
+              ].map((cert, index) => (
+                <span
+                  key={cert}
+                  className="px-4 py-2 bg-emerald-500/20 text-emerald-300 rounded-full text-sm border border-emerald-500/30 hover:border-emerald-400 hover:text-emerald-200 transition-all duration-300 font-medium"
+                  style={{ animationDelay: `${index * 50}ms` }}
+                >
+                  {cert}
+                </span>
+              ))}
+            </div>
+          </div>
+
           {/* Additional Skills */}
           <div className="mt-16 text-center">
             <h3 className="text-xl font-semibold text-white mb-8">Other Skills & Technologies</h3>
             <div className="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
               {[
-                'Agile (Scrum)', 'UML Diagrams', 'Software Testing', 'Test Case Design', 'Performance Testing',
-                'API Testing', 'Responsive Design', 'Version Control',
-                'CI/CD Pipelines', 'Cloud Deployment','Documentation'
+                'Agile (Scrum)', 'System Design', 'Software Architecture', 'Object-Oriented Design', 'Design Patterns',
+                'API Testing', 'Responsive Design', 'Version Control', 'Code Review',
+                'CI/CD Pipelines', 'Cloud Deployment', 'Microservices', 'Serverless Architecture', 'Event-Driven Architecture',
+                'Software Testing', 'Test-Driven Development', 'UML Diagrams', 'Documentation', 'Excel'
               ].map((skill, index) => (
                 <span
                   key={skill}
-                  className="px-4 py-2 bg-gray-800/50 text-gray-300 rounded-full text-sm border border-gray-700 hover:border-purple-500 hover:text-purple-400 transition-all duration-300"
+                  className="px-4 py-2 bg-gray-800/50 text-gray-300 rounded-full text-sm border border-gray-700 hover:border-emerald-500 hover:text-emerald-400 transition-all duration-300"
                   style={{ animationDelay: `${index * 50}ms` }}
                 >
                   {skill}
